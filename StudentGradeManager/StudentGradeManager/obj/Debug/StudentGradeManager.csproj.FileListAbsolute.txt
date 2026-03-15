@@ -1,0 +1,9 @@
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\obj\Debug\StudentGradeManager.csproj.AssemblyReference.cache
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\obj\Debug\StudentGradeManager.Properties.Resources.resources
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\obj\Debug\StudentGradeManager.csproj.GenerateResource.cache
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\obj\Debug\StudentGradeManager.csproj.CoreCompileInputs.cache
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\bin\Debug\StudentGradeManager.exe.config
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\bin\Debug\StudentGradeManager.exe
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\bin\Debug\StudentGradeManager.pdb
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\obj\Debug\StudentGradeManager.exe
+C:\Users\PCM2024\source\repos\StudentGradeManager\StudentGradeManager\obj\Debug\StudentGradeManager.pdb
